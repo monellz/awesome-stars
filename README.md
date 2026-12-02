@@ -22,6 +22,7 @@
 - [Lean](#lean)
 - [MLIR](#mlir)
 - [Markdown](#markdown)
+- [Nix](#nix)
 - [Objective-C](#objective-c)
 - [Objective-C++](#objective-c++)
 - [Others](#others)
@@ -257,6 +258,10 @@
 ## Markdown 
 
 - [KaiserY/rust-book-chinese](https://github.com/KaiserY/rust-book-chinese) - rust 程序设计语言 中文版
+
+## Nix 
+
+- [numtide/llm-agents.nix](https://github.com/numtide/llm-agents.nix) - Nix packages for AI coding agents and development tools. Automatically updated daily.
 
 ## Objective-C 
 

@@ -602,6 +602,7 @@
 
 ## others 
 
+- [mlc-ai/tx-verify](https://github.com/mlc-ai/tx-verify) - 
 - [numtide/llm-agents.nix](https://github.com/numtide/llm-agents.nix) - Nix packages for AI coding agents and development tools. Automatically updated daily.
 - [sf-tensor/tcgen05](https://github.com/sf-tensor/tcgen05) - 
 - [deepseek-ai/DeepInfer](https://github.com/deepseek-ai/DeepInfer) - DeepInfer: High-performance, large-scale inference framework for DeepSeek models

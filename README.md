@@ -246,7 +246,7 @@
 ## Lean 
 
 - [mlc-ai/tx-verify](https://github.com/mlc-ai/tx-verify) - 
-- [tinyobjloader/tinyobjloader](https://github.com/tinyobjloader/tinyobjloader) - Tiny but powerful single file wavefront obj loader
+- [tinyobjloader/tinyobjloader](https://github.com/tinyobjloader/tinyobjloader) - Tiny but powerful wavefront obj library
 
 ## MLIR 
 
